@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Miki 站点资料池",
-  "updatedAt": "2026-08-22",
+  "updatedAt": "2026-11-30",
   "packs": [
     {
       "id": "politics-2027",
@@ -145,6 +145,22 @@
       "author": "QY",
       "usageHint": "加入后可在浏览页按民法章节查看，并在学习页背诵。",
       "manifestUrl": "https://raw.githubusercontent.com/mirrorlious/miki-public-resources/ea044d37af43ee407f97693f963c691a41d65ee2/public-resources/qy-lsat-civil-law/manifest.json"
+    },
+    {
+      "id": "kaoyan-politics-marxism-principles-16",
+      "packId": "kaoyan-politics-marxism-principles-16",
+      "title": "马克思主义基本原理 · 16组原理（PDF）",
+      "description": "原讲义为 3 页 A4 可搜索文字版。另附一页任务单，将 16 组原理分成四组，每组包含闭卷回忆和材料运用。",
+      "subject": "考研政治",
+      "type": "pdf-library",
+      "version": "2026.11.30",
+      "versionYear": 2027,
+      "cardCount": 1,
+      "deckCount": 1,
+      "documentCount": 2,
+      "license": "仅供个人学习",
+      "usageHint": "加入后可在 PDF 学习页切换原理讲义和配套任务。",
+      "manifestUrl": "kaoyan-politics-marxism-principles-16/manifest.json"
     }
   ]
 }
